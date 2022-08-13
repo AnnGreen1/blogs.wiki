@@ -20,4 +20,5 @@
 [20 计算属性可以这样用](https://github.com/AnnGreen1/blogs/wiki/20-%E8%AE%A1%E7%AE%97%E5%B1%9E%E6%80%A7%E5%8F%AF%E4%BB%A5%E8%BF%99%E6%A0%B7%E7%94%A8)         
 [21 块级元素、行内元素、行内块元素](https://github.com/AnnGreen1/blogs/wiki/21-%E5%9D%97%E7%BA%A7%E5%85%83%E7%B4%A0%E3%80%81%E8%A1%8C%E5%86%85%E5%85%83%E7%B4%A0%E3%80%81%E8%A1%8C%E5%86%85%E5%9D%97%E5%85%83%E7%B4%A0)     
 [22 axios基本使用及跨域问题详解](https://github.com/AnnGreen1/blogs/wiki/22-axios%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E5%8F%8A%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98%E8%AF%A6%E8%A7%A3)      
-[23 分页组件的使用](https://github.com/AnnGreen1/blogs/wiki/23-%E5%88%86%E9%A1%B5%E7%BB%84%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8)       
+[23 分页组件的使用](https://github.com/AnnGreen1/blogs/wiki/23-%E5%88%86%E9%A1%B5%E7%BB%84%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8)    
+[24 Vue组件之间的通信](https://github.com/AnnGreen1/blogs/wiki/24-Vue%E7%BB%84%E4%BB%B6%E4%B9%8B%E9%97%B4%E7%9A%84%E9%80%9A%E4%BF%A1)   
