@@ -22,3 +22,7 @@
 [22 axios基本使用及跨域问题详解](https://github.com/AnnGreen1/blogs/wiki/22-axios%E5%9F%BA%E6%9C%AC%E4%BD%BF%E7%94%A8%E5%8F%8A%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98%E8%AF%A6%E8%A7%A3)      
 [23 分页组件的使用](https://github.com/AnnGreen1/blogs/wiki/23-%E5%88%86%E9%A1%B5%E7%BB%84%E4%BB%B6%E7%9A%84%E4%BD%BF%E7%94%A8)    
 [24 Vue组件之间的通信](https://github.com/AnnGreen1/blogs/wiki/24-Vue%E7%BB%84%E4%BB%B6%E4%B9%8B%E9%97%B4%E7%9A%84%E9%80%9A%E4%BF%A1)   
+[25 当其他成员修改了代码git pull怎么用？| git解决push错误failed to push some refs to的解决](https://github.com/AnnGreen1/blogs/wiki/25-%E5%BD%93%E5%85%B6%E4%BB%96%E6%88%90%E5%91%98%E4%BF%AE%E6%94%B9%E4%BA%86%E4%BB%A3%E7%A0%81git-pull%E6%80%8E%E4%B9%88%E7%94%A8%EF%BC%9F%7C-git%E8%A7%A3%E5%86%B3push%E9%94%99%E8%AF%AFfailed-to-push-some-refs-to%E7%9A%84%E8%A7%A3%E5%86%B3)     
+[26 正式入职了，和实习有什么区别？](https://github.com/AnnGreen1/blogs/wiki/26-%E6%AD%A3%E5%BC%8F%E5%85%A5%E8%81%8C%E4%BA%86%EF%BC%8C%E5%92%8C%E5%AE%9E%E4%B9%A0%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%EF%BC%9F)      
+[27 nodejs写增删改查的简单接口](https://github.com/AnnGreen1/blogs/wiki/27-nodejs%E5%86%99%E5%A2%9E%E5%88%A0%E6%94%B9%E6%9F%A5%E7%9A%84%E7%AE%80%E5%8D%95%E6%8E%A5%E5%8F%A3)    
+[28 正确介绍自己的项目，终于不用害怕面试了](https://github.com/AnnGreen1/blogs/wiki/28-%E6%AD%A3%E7%A1%AE%E4%BB%8B%E7%BB%8D%E8%87%AA%E5%B7%B1%E7%9A%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E7%BB%88%E4%BA%8E%E4%B8%8D%E7%94%A8%E5%AE%B3%E6%80%95%E9%9D%A2%E8%AF%95%E4%BA%86)   
