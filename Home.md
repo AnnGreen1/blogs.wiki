@@ -26,4 +26,5 @@
 [26 正式入职了，和实习有什么区别？](https://github.com/AnnGreen1/blogs/wiki/26-%E6%AD%A3%E5%BC%8F%E5%85%A5%E8%81%8C%E4%BA%86%EF%BC%8C%E5%92%8C%E5%AE%9E%E4%B9%A0%E6%9C%89%E4%BB%80%E4%B9%88%E5%8C%BA%E5%88%AB%EF%BC%9F)      
 [27 nodejs写增删改查的简单接口](https://github.com/AnnGreen1/blogs/wiki/27-nodejs%E5%86%99%E5%A2%9E%E5%88%A0%E6%94%B9%E6%9F%A5%E7%9A%84%E7%AE%80%E5%8D%95%E6%8E%A5%E5%8F%A3)    
 [28 正确介绍自己的项目，终于不用害怕面试了](https://github.com/AnnGreen1/blogs/wiki/28-%E6%AD%A3%E7%A1%AE%E4%BB%8B%E7%BB%8D%E8%87%AA%E5%B7%B1%E7%9A%84%E9%A1%B9%E7%9B%AE%EF%BC%8C%E7%BB%88%E4%BA%8E%E4%B8%8D%E7%94%A8%E5%AE%B3%E6%80%95%E9%9D%A2%E8%AF%95%E4%BA%86)   
-[29 nvm如何使用](https://github.com/AnnGreen1/blogs/wiki/29-nvm%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8)
+[29 Conflict: Mutiple assets emit different content to same filename index.html](https://github.com/AnnGreen1/blogs/wiki/29-Conflict:-Mutiple-assets-emit-different-content-to-same-filename-index.html)     
+[30 nvm如何使用](https://github.com/AnnGreen1/blogs/wiki/30-nvm%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8)
